@@ -1,0 +1,11 @@
+# adhyayana-sahakārī — verse recitations
+
+Per-verse audio for the ▶ button on adhyayana-sahakārī reading pages, for texts not already recited elsewhere.
+
+- `SAD/<verse>.mp3` — सद्दर्शनम् (Saddarśanam), 44 verses (prārthanā 0.1, 0.2 and 1–42), upajāti.
+
+**Machine recitation.** Rendered with [Vāgdhenu](https://prathosh.in/vagdhenu/) (Indian Institute of Science; code and
+weights Apache-2.0, BigVGAN-v2 vocoder MIT), a metre-aware Sanskrit chant synthesiser, from the site's proofread text,
+one piece per pāda. Mono MP3, 64 kbps. Not a human recitation; it may mispronounce.
+
+Licence of these recordings: CC BY 4.0 — credit "adhyayana-sahakārī, rendered with Vāgdhenu (IISc)".
