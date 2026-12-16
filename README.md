@@ -8,6 +8,7 @@ Per-verse audio for the ▶ button on adhyayana-sahakārī (and साहित�
 - `AB/<verse>.mp3` — आत्मबोधः (Ātmabodha), 68 verses, anuṣṭubh.
 - `DDV/<verse>.mp3` — दृग्दृश्यविवेकः (Dṛg-dṛśya-viveka), 46 verses, anuṣṭubh.
 - `PD/<chapter>.<verse>.mp3` — पञ्चदशी (Pañcadaśī), 1571 verses, mostly anuṣṭubh.
+- `VC/<verse>.mp3` — विवेकचूडामणिः (Vivekacūḍāmaṇi), 574 of 581 verses so far; mixed metres (anuṣṭubh, upajāti, vasantatilakā, śārdūlavikrīḍita, …), each sung to its own metre's melody (śikhariṇī and others the model has no melody for, to the nearest one).
 - `MPS/<śataka>.<verse>.mp3` — मूकपञ्चशती (Mūka Pañcaśatī), 508 verses (for the sister site साहित्य-व्याकरणम्). Metres the model has
   no melody for (āryā, śikhariṇī, hariṇī, mandākrāntā) are sung to the vasantatilakā tune.
 
