@@ -1,10 +1,12 @@
 # adhyayana-sahakārī — verse recitations
 
-Per-verse audio for the ▶ button on adhyayana-sahakārī reading pages, for texts not already recited elsewhere.
+Per-verse audio for the ▶ button on adhyayana-sahakārī (and साहित्य-व्याकरणम्) reading pages, for texts not already recited elsewhere.
 
 - `SAD/<verse>.mp3` — सद्दर्शनम् (Saddarśanam), 44 verses (prārthanā 0.1, 0.2 and 1–42), upajāti.
 - `UPS/<verse>.mp3` — उपदेशसारम् (Upadeśa Sāram), 30 verses.
 - `RG/<adhyāya>.<verse>.mp3` — श्रीरमणगीता (Śrī Ramaṇa Gītā), 300 verses, mostly anuṣṭubh.
+- `MPS/<śataka>.<verse>.mp3` — मूकपञ्चशती (Mūka Pañcaśatī), 508 verses (for the sister site साहित्य-व्याकरणम्). Metres the model has
+  no melody for (āryā, śikhariṇī, hariṇī, mandākrāntā) are sung to the vasantatilakā tune.
 
 **Machine recitation.** Rendered with [Vāgdhenu](https://prathosh.in/vagdhenu/) (Indian Institute of Science; code and
 weights Apache-2.0, BigVGAN-v2 vocoder MIT), a metre-aware Sanskrit chant synthesiser, from the site's proofread text,
